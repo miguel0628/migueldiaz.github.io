@@ -3,84 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MDS | Bienes raíces</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<title>MDS | Bienes raíces en Puerto Rico</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@200..700&display=swap">
 <link rel="stylesheet" href="mds.css">
 <script src="mds-config.js"></script>
 </head>
 <body>
-<header class="mds-top"><div class="mds-in">
-  <a class="mds-logo" href="index.html">MDS</a>
-  <nav>
-    <a href="index.html" aria-current="page">Inicio</a>
-    <a href="calculadora.html">Calculadora</a>
-    <a href="location.html">Ubicación</a>
-  </nav>
-</div></header>
-<section class="hero">
-  <h1>Encuentra la casa que puedes pagar</h1>
-  <div class="tabs" role="tablist" aria-label="¿Qué quieres hacer?" hidden>
-    <button role="tab" id="t-comprar" aria-controls="comprar" aria-selected="true">Comprar</button>
-    <button role="tab" id="t-vender" aria-controls="vender" aria-selected="false">Vender</button>
-    <button role="tab" id="t-alquilar" aria-controls="alquilar" aria-selected="false">Alquilar</button>
+<header class="photo hero">
+  <div class="top">
+    <a class="logo" href="index.html">MDS</a>
+    <nav>
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="calculadora.html">Calculadora</a>
+      <a href="location.html">Ubicación</a>
+    </nav>
   </div>
-  <div class="panel" id="comprar">
-    <form class="pill" id="inicio-calc">
+  <div class="hero-in">
+    <h1>Tu casa en Puerto Rico</h1>
+    <form class="search" id="buscar">
+      <select id="municipio" aria-label="Municipio"><option value="">Municipio</option><option>Adjuntas</option><option>Aguada</option><option>Aguadilla</option><option>Aguas Buenas</option><option>Aibonito</option><option>Añasco</option><option>Arecibo</option><option>Arroyo</option><option>Barceloneta</option><option>Barranquitas</option><option>Bayamón</option><option>Cabo Rojo</option><option>Caguas</option><option>Camuy</option><option>Canóvanas</option><option>Carolina</option><option>Cataño</option><option>Cayey</option><option>Ceiba</option><option>Ciales</option><option>Cidra</option><option>Coamo</option><option>Comerío</option><option>Corozal</option><option>Culebra</option><option>Dorado</option><option>Fajardo</option><option>Florida</option><option>Guánica</option><option>Guayama</option><option>Guayanilla</option><option>Guaynabo</option><option>Gurabo</option><option>Hatillo</option><option>Hormigueros</option><option>Humacao</option><option>Isabela</option><option>Jayuya</option><option>Juana Díaz</option><option>Juncos</option><option>Lajas</option><option>Lares</option><option>Las Marías</option><option>Las Piedras</option><option>Loíza</option><option>Luquillo</option><option>Manatí</option><option>Maricao</option><option>Maunabo</option><option>Mayagüez</option><option>Moca</option><option>Morovis</option><option>Naguabo</option><option>Naranjito</option><option>Orocovis</option><option>Patillas</option><option>Peñuelas</option><option>Ponce</option><option>Quebradillas</option><option>Rincón</option><option>Río Grande</option><option>Sabana Grande</option><option>Salinas</option><option>San Germán</option><option>San Juan</option><option>San Lorenzo</option><option>San Sebastián</option><option>Santa Isabel</option><option>Toa Alta</option><option>Toa Baja</option><option>Trujillo Alto</option><option>Utuado</option><option>Vega Alta</option><option>Vega Baja</option><option>Vieques</option><option>Villalba</option><option>Yabucoa</option><option>Yauco</option></select>
       <input id="ingreso" inputmode="decimal" autocomplete="off" aria-label="Tu ingreso mensual" placeholder="Tu ingreso mensual">
-      <button class="btn">Calcular</button>
+      <button class="btn light">Ver cuánto puedo comprar</button>
     </form>
-    <p>Mira un precio estimado antes de salir a ver casas.</p>
   </div>
-  <div class="panel" id="vender" hidden>
-    <p>¿Quieres vender tu propiedad? Cuéntame dónde está y qué buscas.</p>
-    <a class="btn" data-wa="Hola, quiero vender mi propiedad." target="_blank" rel="noopener">Hablar de mi venta</a>
+</header>
+<main>
+<section class="wrap band">
+  <h2>Compara tres préstamos antes de buscar</h2>
+  <div class="loans">
+    <div><h3>FHA</h3><b>3.5%</b><p>de pronto</p></div>
+    <div><h3>Convencional</h3><b>20%</b><p>de pronto, sin seguro hipotecario</p></div>
+    <div><h3>Veteranos (VA)</h3><b>0%</b><p>de pronto, para veteranos elegibles</p></div>
   </div>
-  <div class="panel" id="alquilar" hidden>
-    <p>Dime el área, tu presupuesto y cuándo te quieres mudar.</p>
-    <a class="btn" data-wa="Hola, busco una propiedad para alquilar." target="_blank" rel="noopener">Buscar alquiler</a>
-  </div>
-  <svg class="houses" viewBox="0 0 1600 230" aria-hidden="true"><path fill="#2b3d5e" d="M0 230V135L55 97L110 135V230z"/><rect x="23" y="149" width="20" height="24" fill="#16243d"/><rect x="67" y="149" width="20" height="24" fill="#16243d"/><rect x="23" y="189" width="20" height="24" fill="#f2b84b"/><rect x="67" y="189" width="20" height="24" fill="#f2b84b"/><path fill="#354a70" d="M110 230V135L185 97L260 135V230z"/><rect x="153" y="149" width="20" height="24" fill="#f2b84b"/><rect x="197" y="149" width="20" height="24" fill="#16243d"/><rect x="153" y="189" width="20" height="24" fill="#f2b84b"/><rect x="197" y="189" width="20" height="24" fill="#f2b84b"/><path fill="#22324f" d="M260 230V135L315 97L370 135V230z"/><rect x="283" y="149" width="20" height="24" fill="#16243d"/><rect x="327" y="149" width="20" height="24" fill="#f2b84b"/><rect x="283" y="189" width="20" height="24" fill="#16243d"/><rect x="327" y="189" width="20" height="24" fill="#f2b84b"/><path fill="#2b3d5e" d="M370 230V160L435 122L500 160V230z"/><rect x="403" y="174" width="20" height="24" fill="#f2b84b"/><rect x="447" y="174" width="20" height="24" fill="#16243d"/><path fill="#354a70" d="M500 230V135L575 97L650 135V230z"/><rect x="543" y="149" width="20" height="24" fill="#16243d"/><rect x="587" y="149" width="20" height="24" fill="#f2b84b"/><rect x="543" y="189" width="20" height="24" fill="#f2b84b"/><rect x="587" y="189" width="20" height="24" fill="#f2b84b"/><path fill="#22324f" d="M650 230V135L705 85L760 135V230z"/><rect x="673" y="149" width="20" height="24" fill="#f2b84b"/><rect x="717" y="149" width="20" height="24" fill="#16243d"/><rect x="673" y="189" width="20" height="24" fill="#16243d"/><rect x="717" y="189" width="20" height="24" fill="#16243d"/><path fill="#2b3d5e" d="M760 230V160L825 110L890 160V230z"/><rect x="793" y="174" width="20" height="24" fill="#16243d"/><rect x="837" y="174" width="20" height="24" fill="#16243d"/><path fill="#354a70" d="M890 230V160L965 110L1040 160V230z"/><rect x="933" y="174" width="20" height="24" fill="#16243d"/><rect x="977" y="174" width="20" height="24" fill="#f2b84b"/><path fill="#22324f" d="M1040 230V160L1105 122L1170 160V230z"/><rect x="1073" y="174" width="20" height="24" fill="#f2b84b"/><rect x="1117" y="174" width="20" height="24" fill="#16243d"/><path fill="#2b3d5e" d="M1170 230V160L1225 122L1280 160V230z"/><rect x="1193" y="174" width="20" height="24" fill="#16243d"/><rect x="1237" y="174" width="20" height="24" fill="#16243d"/><path fill="#354a70" d="M1280 230V105L1355 55L1430 105V230z"/><rect x="1323" y="119" width="20" height="24" fill="#16243d"/><rect x="1367" y="119" width="20" height="24" fill="#f2b84b"/><rect x="1323" y="159" width="20" height="24" fill="#16243d"/><rect x="1367" y="159" width="20" height="24" fill="#f2b84b"/><rect x="1323" y="199" width="20" height="24" fill="#16243d"/><rect x="1367" y="199" width="20" height="24" fill="#16243d"/><path fill="#22324f" d="M1430 230V135L1495 97L1560 135V230z"/><rect x="1463" y="149" width="20" height="24" fill="#f2b84b"/><rect x="1507" y="149" width="20" height="24" fill="#16243d"/><rect x="1463" y="189" width="20" height="24" fill="#f2b84b"/><rect x="1507" y="189" width="20" height="24" fill="#16243d"/><path fill="#2b3d5e" d="M1560 230V160L1625 122L1690 160V230z"/><rect x="1593" y="174" width="20" height="24" fill="#16243d"/><rect x="1637" y="174" width="20" height="24" fill="#f2b84b"/></svg>
-</section>
-<section class="mds-main" id="propiedades" hidden>
-  <h2>Propiedades</h2>
-  <div class="cards"></div>
-</section>
-<section class="mds-main calc">
-  <h2>¿Cuánta casa puedes comprar?</h2>
-  <div>
-    <p>Compara préstamos FHA, convencionales y de veteranos (VA) con tus ingresos, tus deudas y tu pago inicial.</p>
+  <div class="split">
+    <p>La calculadora estima el precio de casa, el pago mensual y el dinero que necesitas para el pronto y los gastos de cierre.</p>
     <a class="btn" href="calculadora.html">Abrir la calculadora</a>
   </div>
 </section>
+<section id="propiedades" hidden><div class="wrap band">
+  <h2>Propiedades</h2>
+  <div class="cards"></div>
+</div></section>
+<section class="pale"><div class="wrap band">
+  <h2>¿Dónde quieres vivir?</h2>
+  <div class="towns">
+    <a href="calculadora.html" data-town="San Juan">San Juan</a>
+    <a href="calculadora.html" data-town="Guaynabo">Guaynabo</a>
+    <a href="calculadora.html" data-town="Dorado">Dorado</a>
+    <a href="calculadora.html" data-town="Carolina">Carolina</a>
+    <a href="calculadora.html" data-town="Bayamón">Bayamón</a>
+    <a href="calculadora.html" data-town="Caguas">Caguas</a>
+    <a href="calculadora.html" data-town="Ponce">Ponce</a>
+    <a href="calculadora.html" data-town="Mayagüez">Mayagüez</a>
+  </div>
+</div></section>
+<section class="sell" id="contacto" hidden>
+  <div><h2>Vende tu propiedad</h2><p>Cuéntame dónde está y qué buscas.</p><a class="btn light" data-wa="Hola, quiero vender mi propiedad." target="_blank" rel="noopener">Hablar de mi venta</a></div>
+  <div><h2>Busca un alquiler</h2><p>Dime el área, tu presupuesto y cuándo te quieres mudar.</p><a class="btn light" data-wa="Hola, busco una propiedad para alquilar." target="_blank" rel="noopener">Buscar alquiler</a></div>
+</section>
+</main>
 <script>
 (function () {
   var M = window.MDS || {}, tel = (M.whatsapp || '').replace(/\D/g, '');
-  var tabs = [].slice.call(document.querySelectorAll('[role=tab]'));
-  function pick(t) {
-    tabs.forEach(function (b) {
-      var on = b === t;
-      b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
-      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
-    });
-  }
-  if (tel) {
-    document.querySelector('.tabs').hidden = false;
-    document.querySelectorAll('[data-wa]').forEach(function (a) {
-      a.href = 'https://wa.me/' + tel + '?text=' + encodeURIComponent(a.getAttribute('data-wa'));
-    });
-    tabs.forEach(function (b, i) {
-      b.addEventListener('click', function () { pick(b); });
-      b.addEventListener('keydown', function (e) {
-        var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-        if (d) { var n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); }
-      });
-    });
-    pick(tabs[0]);
-  }
-  document.getElementById('inicio-calc').addEventListener('submit', function (e) {
+  document.getElementById('contacto').hidden = !tel;
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    a.href = 'https://wa.me/' + tel + '?text=' + encodeURIComponent(a.getAttribute('data-wa'));
+  });
+  document.getElementById('buscar').addEventListener('submit', function (e) {
     e.preventDefault();
-    try { sessionStorage.setItem('mds-ingreso', document.getElementById('ingreso').value); } catch (x) {}
+    try {
+      sessionStorage.setItem('mds-ingreso', document.getElementById('ingreso').value);
+      sessionStorage.setItem('mds-municipio', document.getElementById('municipio').value);
+    } catch (x) {}
     location.href = 'calculadora.html';
+  });
+  document.querySelectorAll('[data-town]').forEach(function (a) {
+    a.addEventListener('click', function () { try { sessionStorage.setItem('mds-municipio', a.getAttribute('data-town')); } catch (x) {} });
   });
   var list = M.propiedades || [], box = document.querySelector('.cards');
   list.forEach(function (p) {
@@ -94,6 +92,6 @@
   document.getElementById('propiedades').hidden = !list.length;
 })();
 </script>
-<footer class="foot"><div class="mds-in"><span class="mds-logo">MDS</span><span>Bienes raíces en Puerto Rico</span></div></footer>
+<footer class="foot"><div class="wrap"><span class="logo">MDS</span><span>Bienes raíces en Puerto Rico</span></div></footer>
 </body>
 </html>
